@@ -38,15 +38,15 @@ h1,
 h2,
 h3,
 h4 {
-    font-family: "DM Sans", Arial, Helvetica, sans-serif;
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
     color: #241711;
-    line-height: 1.22;
+    line-height: 1.24;
 }
 
 h1 {
-    font-size: 34px;
+    font-size: 30px;
     font-weight: 700;
-    letter-spacing: -0.4px;
+    letter-spacing: -0.2px;
 }
 
 h2 {
@@ -164,35 +164,46 @@ textarea:focus-visible {
     border-bottom: 1px solid rgba(235, 210, 140, 0.2);
 }
 
+.header-brand-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 0 8px 0;
+    border-bottom: 1px solid rgba(235, 210, 140, 0.2);
+}
+
 .navbar {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 14px;
-    padding: 12px 0;
+    padding: 8px 0 10px 0;
 }
 
 .brand-name {
-    font-size: 22px;
+    font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+    font-size: 28px;
     font-weight: 700;
     color: #EBD28C;
     white-space: nowrap;
-    letter-spacing: 0.2px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    line-height: 1.15;
 }
 
 .menu-toggle {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-height: 42px;
-    padding: 8px 14px;
+    min-height: 34px;
+    padding: 6px 12px;
     background-color: transparent;
     color: #FAF8F5;
     border: 1px solid #C89B3C;
     border-radius: 6px;
     font-family: inherit;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
     cursor: pointer;
 }
@@ -243,11 +254,11 @@ textarea:focus-visible {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-height: 46px;
-    padding: 12px 22px;
-    border-radius: 8px;
+    min-height: 36px;
+    padding: 8px 16px;
+    border-radius: 6px;
     font-family: inherit;
-    font-size: 15px;
+    font-size: 13.5px;
     font-weight: 700;
     border: 2px solid transparent;
     cursor: pointer;
@@ -304,9 +315,9 @@ textarea:focus-visible {
 }
 
 .btn-small {
-    min-height: 40px;
-    padding: 8px 16px;
-    font-size: 14px;
+    min-height: 32px;
+    padding: 6px 13px;
+    font-size: 12.5px;
 }
 
 .button-group {
@@ -327,6 +338,22 @@ textarea:focus-visible {
     background-color: #F3EDE4;
     border-top: 1px solid #E5DDD3;
     border-bottom: 1px solid #E5DDD3;
+}
+
+.custom-catering-section {
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+}
+
+.custom-catering-section h2 {
+    font-family: "Lora", Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.custom-catering-section p,
+.custom-catering-section li,
+.custom-catering-section .btn {
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
 }
 
 .section-dark {
@@ -365,6 +392,8 @@ textarea:focus-visible {
 
 .hero-title {
     color: #FAF8F5;
+    font-size: 24px;
+    line-height: 1.28;
     margin-bottom: 14px;
 }
 
@@ -595,14 +624,14 @@ textarea:focus-visible {
 }
 
 .filter-btn {
-    min-height: 40px;
-    padding: 8px 16px;
+    min-height: 32px;
+    padding: 6px 12px;
     border-radius: 6px;
     border: 1px solid #C89B3C;
     background-color: #FFFFFF;
     color: #241711;
     font-family: inherit;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
     cursor: pointer;
     transition: background-color 0.2s ease, color 0.2s ease;
@@ -624,6 +653,27 @@ textarea:focus-visible {
 
 .menu-category-card.is-hidden {
     display: none;
+}
+
+.menu-cards-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.menu-poster-card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 28px rgba(59, 30, 18, 0.14);
+    border: 1px solid #E5DDD3;
+    background-color: #2B1810;
+}
+
+.menu-poster-card img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
 .menu-category-head {
@@ -851,11 +901,24 @@ textarea:focus-visible {
    ============================================================ */
 @media (min-width: 768px) {
     h1 {
-        font-size: 42px;
+        font-size: 36px;
+    }
+
+    .hero-title {
+        font-size: 28px;
     }
 
     h2 {
-        font-size: 27px;
+        font-size: 26px;
+    }
+
+    .header-brand-row {
+        padding: 14px 0 10px 0;
+    }
+
+    .brand-name {
+        font-size: 34px;
+        letter-spacing: 2.5px;
     }
 
     .menu-toggle {
@@ -864,13 +927,16 @@ textarea:focus-visible {
 
     .navbar {
         flex-wrap: nowrap;
+        justify-content: center;
+        gap: 28px;
+        padding: 10px 0 12px 0;
     }
 
     .nav-links {
         display: flex;
         flex-direction: row;
         width: auto;
-        gap: 22px;
+        gap: 24px;
         padding-top: 0;
         border-top: none;
     }
@@ -899,11 +965,20 @@ textarea:focus-visible {
     .slider-stage {
         height: 440px;
     }
+
+    .menu-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+    }
 }
 
 @media (min-width: 1024px) {
     h1 {
-        font-size: 46px;
+        font-size: 40px;
+    }
+
+    .hero-title {
+        font-size: 32px;
     }
 
     .grid-3 {

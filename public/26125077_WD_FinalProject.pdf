@@ -1,0 +1,134 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 5756 >>
+stream
+BT /F2 17.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 109.32 774.00 Tm (Website Development Final Project Summary) Tj ET
+BT /F1 11.00 Tf 0.300 0.300 0.300 rg 1 0 0 1 187.78 752.00 Tm (Project: Website for Sizzle Drop \(Hyderabad\)) Tj ET
+BT /F2 10.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.00 720.00 Tm (Student Name:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 139.01 720.00 Tm (Jaswanth Reddy) Tj ET
+BT /F2 10.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.00 703.50 Tm (Roll Number:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 130.84 703.50 Tm (26125077) Tj ET
+BT /F2 10.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.00 687.00 Tm (Program:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 111.59 687.00 Tm (BBA in Digital Business and Entrepreneurship \(DBE\), IIM Bangalore) Tj ET
+BT /F2 10.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.00 670.50 Tm (Live Website:) Tj ET
+BT /F1 10.50 Tf 0.067 0.333 0.800 rg 1 0 0 1 132.60 670.50 Tm (https://catering-mauve-two.vercel.app/) Tj ET
+0.067 0.333 0.800 RG 0.75 w 132.60 668.90 m 310.59 668.90 l S
+BT /F2 10.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.00 654.00 Tm (GitHub Repository:) Tj ET
+BT /F1 10.50 Tf 0.067 0.333 0.800 rg 1 0 0 1 161.17 654.00 Tm (https://github.com/JashForger/IIMB-project) Tj ET
+0.067 0.333 0.800 RG 0.75 w 161.17 652.40 m 359.58 652.40 l S
+BT /F2 12.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.00 621.50 Tm (1. About the Business and Its Needs) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 601.50 Tm (For my final project, I built a website for Sizzle Drop, a homemade food catering service based in) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 586.50 Tm (Hyderabad. The business is run by my mother and has been operating for the past month, and I built) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 571.50 Tm (this site with her full permission. Sizzle Drop specializes in custom catering for 10 to 100 people for) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 556.50 Tm (weddings, family parties, and bulk orders, alongside homemade 200 g snack and sweet packs) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 541.50 Tm (cooked with no palm oil.) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 516.50 Tm (Before building this website, Sizzle Drop relied mainly on word of mouth and WhatsApp inquiries.) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 501.50 Tm (Customers looking to see real photos and videos of past catering spreads, check opening hours) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 486.50 Tm (\(11:00 AM to 6:00 PM\), find the Hyderabad location, or understand the 2-day advance booking rule) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 471.50 Tm (had to message repeatedly for basic details. The business needed a clean, trustworthy website) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 456.50 Tm (where event hosts could view real dishes and book directly.) Tj ET
+BT /F2 12.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.00 425.50 Tm (2. Objectives of the Website) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 407.50 Tm (My main goals while planning the site were:) Tj ET
+0.14 0.14 0.14 rg 78.90 389.90 m 78.90 390.95 78.05 391.80 77.00 391.80 c 75.95 391.80 75.10 390.95 75.10 389.90 c 75.10 388.85 75.95 388.00 77.00 388.00 c 78.05 388.00 78.90 388.85 78.90 389.90 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 386.50 Tm (Highlight custom event catering \(10 to 100 people\):) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 347.89 386.50 Tm (Clearly explain that Sizzle Drop) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 371.50 Tm (prepares custom dishes to order for weddings, house parties, and bulk orders, with at least 2) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 356.50 Tm (days advance notice.) Tj ET
+0.14 0.14 0.14 rg 78.90 338.90 m 78.90 339.95 78.05 340.80 77.00 340.80 c 75.95 340.80 75.10 339.95 75.10 338.90 c 75.10 337.85 75.95 337.00 77.00 337.00 c 78.05 337.00 78.90 337.85 78.90 338.90 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 335.50 Tm (Build trust with real food photos and videos:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 315.78 335.50 Tm (Showcase authentic catering videos and) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 320.50 Tm (close-up dish photos \(biryani, vegetable pulao, curries, masala vada, and golden bonda\) right) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 305.50 Tm (on the entry page and gallery.) Tj ET
+0.14 0.14 0.14 rg 78.90 287.90 m 78.90 288.95 78.05 289.80 77.00 289.80 c 75.95 289.80 75.10 288.95 75.10 287.90 c 75.10 286.85 75.95 286.00 77.00 286.00 c 78.05 286.00 78.90 286.85 78.90 287.90 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 284.50 Tm (Display homemade snack add-ons transparently:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 337.99 284.50 Tm (Present the secondary Per 200 g menu) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 269.50 Tm (for Snacks, Sweets, and Laddus comparing Cold Pressed Oil and Regular Oil prices.) Tj ET
+0.14 0.14 0.14 rg 78.90 251.90 m 78.90 252.95 78.05 253.80 77.00 253.80 c 75.95 253.80 75.10 252.95 75.10 251.90 c 75.10 250.85 75.95 250.00 77.00 250.00 c 78.05 250.00 78.90 250.85 78.90 251.90 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 248.50 Tm (Make booking fast via WhatsApp and Maps:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 311.71 248.50 Tm (Provide direct click-to-WhatsApp buttons) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 233.50 Tm (\(98493 59438\), click-to-call phone links, a Google Maps location link, and a validated booking) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 218.50 Tm (form.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Annot /Subtype /Link /Rect [132.60 668.50 310.59 681.00] /Border [0 0 0] /A << /S /URI /URI (https://catering-mauve-two.vercel.app/) >> >>
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [161.17 652.00 359.58 664.50] /Border [0 0 0] /A << /S /URI /URI (https://github.com/JashForger/IIMB-project) >> >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R /Annots [5 0 R 6 0 R] >>
+endobj
+8 0 obj
+<< /Length 4926 >>
+stream
+BT /F2 12.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.00 774.00 Tm (3. Design Choices and Structure) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 756.00 Tm (I structured the website across five focused pages \(Home, About, Catering & Menu, Gallery, and) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 62.00 741.00 Tm (Contact\) so visitors can find catering details quickly without feeling overwhelmed.) Tj ET
+0.14 0.14 0.14 rg 78.90 721.40 m 78.90 722.45 78.05 723.30 77.00 723.30 c 75.95 723.30 75.10 722.45 75.10 721.40 c 75.10 720.35 75.95 719.50 77.00 719.50 c 78.05 719.50 78.90 720.35 78.90 721.40 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 718.00 Tm (Color Palette and Typography:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 245.78 718.00 Tm (I paired a rich espresso-brown header and hero \(#241109 /) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 703.00 Tm (#3B1E12\) with warm off-white page backgrounds \(#FAF8F5\), crisp white cards, and) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 688.00 Tm (high-contrast soft gold buttons \(#EBD28C\) for clear calls to action. I used DM Sans throughout) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 673.00 Tm (for a clean, modern, and natural local-business look.) Tj ET
+0.14 0.14 0.14 rg 78.90 653.40 m 78.90 654.45 78.05 655.30 77.00 655.30 c 75.95 655.30 75.10 654.45 75.10 653.40 c 75.10 652.35 75.95 651.50 77.00 651.50 c 78.05 651.50 78.90 652.35 78.90 653.40 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 650.00 Tm (Media-First Hero and Animations:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 260.94 650.00 Tm (Instead of heavy blocks of text, the home page opens with) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 635.00 Tm (an autoplaying catering video and clickable switcher dots to browse videos and close-up food) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 620.00 Tm (photos, paired with subtle entrance and scroll-reveal animations.) Tj ET
+0.14 0.14 0.14 rg 78.90 600.40 m 78.90 601.45 78.05 602.30 77.00 602.30 c 75.95 602.30 75.10 601.45 75.10 600.40 c 75.10 599.35 75.95 598.50 77.00 598.50 c 78.05 598.50 78.90 599.35 78.90 600.40 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 597.00 Tm (Mobile-First Responsiveness:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 241.70 597.00 Tm (Because most Hyderabad customers open links shared over) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 582.00 Tm (WhatsApp on their phones, I built the layout mobile-first using CSS Grid and Flexbox with) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 567.00 Tm (breakpoints at 768px and 1024px and a collapsible mobile menu.) Tj ET
+BT /F2 12.50 Tf 0.100 0.100 0.100 rg 1 0 0 1 62.00 534.00 Tm (4. Tools and Technologies Used) Tj ET
+0.14 0.14 0.14 rg 78.90 519.40 m 78.90 520.45 78.05 521.30 77.00 521.30 c 75.95 521.30 75.10 520.45 75.10 519.40 c 75.10 518.35 75.95 517.50 77.00 517.50 c 78.05 517.50 78.90 518.35 78.90 519.40 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 516.00 Tm (HTML5, CSS3, and Vanilla JavaScript:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 281.98 516.00 Tm (Used semantic HTML5 tags, one shared external) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 501.00 Tm (stylesheet \(style.css\), and vanilla JavaScript \(script.js\) for the mobile menu toggle, hero) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 486.00 Tm (video/photo switcher, scroll reveals, menu category filter, gallery slider, and booking form) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 471.00 Tm (validation that generates a pre-filled WhatsApp message.) Tj ET
+0.14 0.14 0.14 rg 78.90 451.40 m 78.90 452.45 78.05 453.30 77.00 453.30 c 75.95 453.30 75.10 452.45 75.10 451.40 c 75.10 450.35 75.95 449.50 77.00 449.50 c 78.05 449.50 78.90 450.35 78.90 451.40 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 448.00 Tm (Browser Testing & Responsive Debugging:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 308.79 448.00 Tm (Tested layout responsiveness across mobile) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 433.00 Tm (\(360px\), tablet \(768px\), and desktop \(1200px\) screens along with video playback and) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 418.00 Tm (WhatsApp/Maps links.) Tj ET
+0.14 0.14 0.14 rg 78.90 398.40 m 78.90 399.45 78.05 400.30 77.00 400.30 c 75.95 400.30 75.10 399.45 75.10 398.40 c 75.10 397.35 75.95 396.50 77.00 396.50 c 78.05 396.50 78.90 397.35 78.90 398.40 c f
+BT /F2 10.50 Tf 0.120 0.120 0.120 rg 1 0 0 1 90.00 395.00 Tm (GitHub & Vercel:) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 176.35 395.00 Tm (Used GitHub for version control and public source-code hosting, and Vercel) Tj ET
+BT /F1 10.50 Tf 0.140 0.140 0.140 rg 1 0 0 1 90.00 380.00 Tm (for building and deploying the live production website.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000217 00000 n 
+0000006025 00000 n 
+0000006189 00000 n 
+0000006357 00000 n 
+0000006515 00000 n 
+0000011493 00000 n 
+0000011629 00000 n 
+trailer
+<< /Size 11 /Root 10 0 R >>
+startxref
+11679
+%%EOF

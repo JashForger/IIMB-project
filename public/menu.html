@@ -4,18 +4,19 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Catering &amp; Menu — Sizzle Drop</title>
-        <meta name="description" content="Custom catering for 10 to 100 people in Hyderabad plus homemade 200 g snack and sweet packs." />
+        <meta name="description" content="Sizzle Drop menu (Per 500 g) for homemade snacks, sweets, laddus, veg &amp; non-veg pickles, plus custom catering for 10 to 100 people in Hyderabad." />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Lora:wght@600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet" />
         <link rel="stylesheet" href="style.css" />
     </head>
     <body>
         <header class="site-header">
             <div class="central-box">
-                <nav class="navbar" aria-label="Main navigation">
+                <div class="header-brand-row">
                     <a href="index.html" class="brand-name">Sizzle Drop</a>
-
+                </div>
+                <nav class="navbar" aria-label="Main navigation">
                     <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">
                         Menu
                     </button>
@@ -39,12 +40,30 @@
             <section class="page-banner">
                 <div class="central-box">
                     <h1>Catering &amp; Menu</h1>
-                    <p>Custom catering for 10 to 100 guests. Order 2 days in advance.</p>
+                    <p>Homemade snacks, sweets, laddus, pickles &amp; custom catering. Order 2 days in advance.</p>
                 </div>
             </section>
 
-            <!-- Main Business: Custom Catering -->
+            <!-- Top Section: Menu Images from PDF -->
             <section class="section">
+                <div class="central-box">
+                    <div class="section-header">
+                        <h2>Menu</h2>
+                    </div>
+
+                    <div class="menu-cards-grid">
+                        <div class="menu-poster-card">
+                            <img src="assets/aistudio/sizzle_drop_menu_1.jpg" alt="Sizzle Drop Menu — Snacks, Sweets, and Laddus (Per 500 g)" />
+                        </div>
+                        <div class="menu-poster-card">
+                            <img src="assets/aistudio/sizzle_drop_menu_2.jpg" alt="Sizzle Drop Menu — Veg Pickles and Non-Veg Pickles (Per 500 g)" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Next Section: Custom Event Catering -->
+            <section class="section section-warm custom-catering-section">
                 <div class="central-box">
                     <div class="grid-2">
                         <div>
@@ -75,143 +94,6 @@
                             </div>
                         </div>
                     </div>
-                </div>
-            </section>
-
-            <!-- Secondary Section: Homemade Snacks & Sweets -->
-            <section class="section section-warm">
-                <div class="central-box">
-                    <div class="section-header">
-                        <h2>Homemade Snacks &amp; Sweets (Per 200 g)</h2>
-                        <p class="muted-text">Optional home-food packs available on pre-order.</p>
-                    </div>
-
-                    <div class="filter-bar" aria-label="Menu category filter">
-                        <button type="button" class="filter-btn active" data-category="all">All</button>
-                        <button type="button" class="filter-btn" data-category="snacks">Snacks</button>
-                        <button type="button" class="filter-btn" data-category="sweets">Sweets</button>
-                        <button type="button" class="filter-btn" data-category="laddus">Laddus</button>
-                    </div>
-
-                    <article class="card menu-category-card" data-category="snacks">
-                        <div class="menu-category-head">
-                            <h3>Snacks</h3>
-                            <span class="muted-text">Per 200 g</span>
-                        </div>
-                        <div class="table-wrapper">
-                            <table class="menu-table">
-                                <thead>
-                                    <tr>
-                                        <th>Item</th>
-                                        <th>Cold Pressed Oil</th>
-                                        <th>Regular Oil</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Murukulu</td>
-                                        <td class="price-cell">&#8377;99</td>
-                                        <td class="price-cell">&#8377;79</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Chekkalu</td>
-                                        <td class="price-cell">&#8377;99</td>
-                                        <td class="price-cell">&#8377;79</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Hot Gavvalu</td>
-                                        <td class="price-cell">&#8377;99</td>
-                                        <td class="price-cell">&#8377;79</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Kara Bundi</td>
-                                        <td class="price-cell">&#8377;109</td>
-                                        <td class="price-cell">&#8377;89</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Ribbon Murukulu</td>
-                                        <td class="price-cell">&#8377;109</td>
-                                        <td class="price-cell">&#8377;89</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Karapposa</td>
-                                        <td class="price-cell">&#8377;109</td>
-                                        <td class="price-cell">&#8377;89</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </article>
-
-                    <article class="card menu-category-card" data-category="sweets">
-                        <div class="menu-category-head">
-                            <h3>Sweets</h3>
-                            <span class="muted-text">Per 200 g</span>
-                        </div>
-                        <div class="table-wrapper">
-                            <table class="menu-table">
-                                <thead>
-                                    <tr>
-                                        <th>Item</th>
-                                        <th>Cold Pressed Oil</th>
-                                        <th>Regular Oil</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Gavvalu</td>
-                                        <td class="price-cell">&#8377;119</td>
-                                        <td class="price-cell">&#8377;89</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Ariselu</td>
-                                        <td class="price-cell">&#8377;129</td>
-                                        <td class="price-cell">&#8377;99</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Kobbari Boorelu</td>
-                                        <td class="price-cell">&#8377;129</td>
-                                        <td class="price-cell">&#8377;99</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </article>
-
-                    <article class="card menu-category-card" data-category="laddus">
-                        <div class="menu-category-head">
-                            <h3>Laddus</h3>
-                            <span class="muted-text">Per 200 g</span>
-                        </div>
-                        <div class="table-wrapper">
-                            <table class="menu-table">
-                                <thead>
-                                    <tr>
-                                        <th>Item</th>
-                                        <th>Price</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Palli-Patti Laddu</td>
-                                        <td class="price-cell">&#8377;79</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Ravva Laddu</td>
-                                        <td class="price-cell">&#8377;99</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Nuvvula Laddu</td>
-                                        <td class="price-cell">&#8377;129</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Sunnundalu</td>
-                                        <td class="price-cell">&#8377;149</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </article>
                 </div>
             </section>
         </main>
